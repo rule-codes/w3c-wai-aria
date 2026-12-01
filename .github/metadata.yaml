@@ -1,0 +1,13 @@
+# .github/metadata.yaml
+description: "Swift implementation of Accessible Rich Internet Applications (WAI-ARIA) 1.2: states, properties and their value types."
+topics:
+  - standards
+  - w3c
+  - wai-aria
+  - aria
+  - accessibility
+homepage: "https://rule.codes"
+readme:
+  family: E
+embedded-target: W3C WAI-ARIA
+layer: standards

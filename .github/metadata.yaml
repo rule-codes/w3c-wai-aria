@@ -10,4 +10,4 @@ homepage: "https://rule.codes"
 readme:
   family: E
 embedded-target: W3C WAI-ARIA
-layer: standards
+class: standard

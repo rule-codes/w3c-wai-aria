@@ -33,3 +33,24 @@ extension `W3C.WAI_ARIA.Tristate Tests` {
         }
     }
 }
+
+extension `W3C.WAI_ARIA.Tristate Tests` {
+    @Suite
+    struct `The undefined value` {
+        private static func values(_ tristate: W3C.WAI_ARIA.Tristate) -> [W3C.WAI_ARIA.Tristate] {
+            switch tristate {
+            case .true, .false, .mixed: [.true, .false, .mixed]
+            }
+        }
+
+        @Test
+        func `undefined is the attribute being absent, never a value or its text`() {
+            let absent: W3C.WAI_ARIA.Tristate? = nil
+            #expect(absent == nil)
+            for value in Self.values(.mixed) {
+                #expect(String(value) != "undefined")
+                #expect(Optional(value) != absent)
+            }
+        }
+    }
+}

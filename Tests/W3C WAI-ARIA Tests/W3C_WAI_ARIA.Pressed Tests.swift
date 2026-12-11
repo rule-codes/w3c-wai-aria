@@ -19,3 +19,14 @@ extension `W3C.WAI_ARIA.Pressed Tests` {
         }
     }
 }
+
+extension `W3C.WAI_ARIA.Pressed Tests`.`The aria-pressed state` {
+    @Test
+    func `false says pressable and not pressed, which differs from an absent attribute`() {
+        let absent: W3C.WAI_ARIA.Pressed? = nil
+        let released: W3C.WAI_ARIA.Pressed? = W3C.WAI_ARIA.Pressed(false)
+        #expect(released != absent)
+        #expect(released?.value == .false)
+        #expect(String(W3C.WAI_ARIA.Pressed(false).value) == "false")
+    }
+}

@@ -13,8 +13,8 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "W3C WAI-ARIA",
-            targets: ["W3C WAI-ARIA"]
+            name: "W3C WAI ARIA",
+            targets: ["W3C WAI ARIA"]
         )
     ],
     dependencies: [
@@ -22,15 +22,15 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "W3C WAI-ARIA",
+            name: "W3C WAI ARIA",
             dependencies: [
                 .product(name: "W3C", package: "w3c")
             ]
         ),
         .testTarget(
-            name: "W3C WAI-ARIA Tests",
+            name: "W3C WAI ARIA Tests",
             dependencies: [
-                .target(name: "W3C WAI-ARIA")
+                .target(name: "W3C WAI ARIA")
             ]
         ),
     ],

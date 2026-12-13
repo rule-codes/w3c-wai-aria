@@ -6,7 +6,7 @@ Class: standard.
 
 ## Products
 
-- `W3C WAI-ARIA` (library)
+- `W3C WAI ARIA` (library)
 
 ## Platforms
 

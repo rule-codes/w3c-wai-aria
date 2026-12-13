@@ -2,4 +2,4 @@ version: 1
 builder:
   configs:
   - documentation_targets:
-    - W3C WAI-ARIA
+    - W3C WAI ARIA

@@ -20,6 +20,6 @@ Class: standard.
 
 ### W3C_WAI_ARIA
 
-- `W3C.WAI_ARIA` (enum)
-- `W3C.WAI_ARIA.Pressed` (struct)
-- `W3C.WAI_ARIA.Tristate` (enum)
+- `W3C.WAIARIA` (enum)
+- `W3C.WAIARIA.Pressed` (struct)
+- `W3C.WAIARIA.Tristate` (enum)

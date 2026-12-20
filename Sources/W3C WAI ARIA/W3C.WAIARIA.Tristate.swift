@@ -1,6 +1,6 @@
 public import W3C
 
-extension W3C.WAI_ARIA {
+extension W3C.WAIARIA {
     @frozen public enum Tristate: Sendable, Hashable {
         case `true`
         case `false`

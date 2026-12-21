@@ -4,6 +4,13 @@ Use this package when you write or read WAI-ARIA attributes: the states and prop
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/w3c-wai-aria", branch: "main")`
+- `.product(name: "W3C WAI ARIA", package: "w3c-wai-aria")`
+
 ## Products
 
 - `W3C WAI ARIA` (library)

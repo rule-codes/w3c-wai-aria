@@ -1,10 +1,12 @@
 # w3c-wai-aria
 
+An independent implementation of W3C WAI ARIA. Not affiliated with, endorsed by or certified by the W3C.
+
 Use this package when you write or read WAI-ARIA attributes: the states and properties of Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation of 6 June 2023, and the value types they take.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
